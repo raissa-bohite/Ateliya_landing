@@ -1,0 +1,213 @@
+.pricing {
+  width: var(--spread);
+  max-width: 66rem;
+  margin-inline: auto;
+  color: var(--color-primary-dark);
+}
+.pricing .plan-grid {
+  display: grid;
+  gap: clamp(1rem, 2vw, 1.8rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+}
+.pricing .plan,
+.pricing .loading-plans div {
+  background: #e0eee3;
+  border-radius: 2rem;
+  min-height: clamp(18rem, 24vw, 20rem);
+}
+.pricing .loading-plans div { opacity: .65; }
+.pricing .plan {
+  --accent: #0c5e3f;
+  --reel: #fff9e7;
+  --thread: #b0d3ba;
+  --spark: #e8960a;
+  --muted: #345449;
+  --seam: #21664759;
+  --ink: white;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(2rem, 3.1vw, 2.65rem);
+}
+.pricing .plan:only-child { width: min(100%, 34rem); justify-self: center; }
+.pricing .annual {
+  --accent: #ffca68;
+  --reel: #094b38;
+  --thread: #956124;
+  --spark: #ffca68;
+  --muted: #ddede3;
+  --seam: #fbd78b70;
+  --ink: #073b2d;
+  background: #073b2d;
+  color: var(--paper);
+}
+.pricing .plan::after {
+  content: "";
+  position: absolute;
+  inset: .8rem;
+  border-radius: 1.35rem;
+  border: 1px dashed var(--seam);
+  pointer-events: none;
+}
+.pricing .spools {
+  position: absolute;
+  width: 39%;
+  right: 0;
+  top: 5%;
+  color: var(--accent);
+  z-index: -1;
+}
+.pricing h2 { font: 600 clamp(1.5rem, 2.15vw, 2rem)/1.08 var(--display); letter-spacing: -.045em; }
+.pricing .plan h2 { max-width: 73%; text-wrap: balance; }
+.pricing .amount { margin: 1.3rem 0 1.65rem; }
+.pricing .amount strong {
+  display: block;
+  font: 600 clamp(2.15rem, 3.35vw, 3.4rem)/1 var(--display);
+  letter-spacing: -.035em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+.pricing .amount small { font-size: .64em; letter-spacing: -.03em; }
+.pricing .amount span {
+  display: block;
+  margin-top: .55rem;
+  font-size: .97rem;
+  color: var(--muted);
+}
+.pricing .bonus {
+  margin: -.8rem 0 1.3rem;
+  border-radius: 3rem;
+  padding: .3rem .75rem;
+  background: #ffca6826;
+  color: var(--accent);
+  font-size: .82rem;
+  font-weight: 600;
+}
+.pricing .plan button, .pricing .included a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border-radius: 99px;
+  padding: 1rem;
+  font-size: .95rem;
+  line-height: 1.35;
+  font-weight: 600;
+  transition: color .2s, background .2s;
+}
+.pricing .plan button {
+  width: 100%;
+  margin-top: auto;
+  color: var(--ink);
+  background: var(--accent);
+  cursor: pointer;
+}
+.pricing .plan button:disabled { cursor: wait; opacity: .65; }
+.pricing .plan button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.pricing .plan button:hover:enabled { background: #073b2d; }
+.pricing .annual button:hover:enabled { background: var(--paper); }
+.pricing .country, .pricing .country-select {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  font-weight: 500;
+  font-size: .9rem;
+  margin-top: 1.25rem;
+  color: var(--color-text-secondary);
+}
+.pricing .country-select {
+  width: fit-content;
+  max-width: 100%;
+  position: relative;
+  margin: 0 auto 1.6rem;
+}
+.pricing .country-select select {
+  appearance: none;
+  padding: .8rem 2.7rem;
+  border-radius: 99px;
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+  cursor: pointer;
+  font-size: 1rem;
+}
+.pricing .country-select svg { position: absolute; pointer-events: none; }
+.pricing .country-select svg:first-child { left: 1rem; }
+.pricing .country-select svg:last-child { right: 1rem; }
+.pricing .included {
+  margin: clamp(2.6rem, 5vw, 5rem) auto 0;
+  text-align: center;
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+  border-bottom: 1px dashed #aec3b3;
+}
+.pricing .included h2 { font-size: clamp(2.2rem, 3.6vw, 3.7rem); text-wrap: balance; }
+.pricing em { font: italic 600 1.17em/1 var(--font-serif); color: var(--color-primary); }
+.pricing .allowances, .pricing .exclusions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.pricing .allowances {
+  margin-block: 2rem 1.25rem;
+  gap: 1.2rem clamp(1.25rem, 5vw, 5rem);
+  font-weight: 550;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+}
+.pricing li { display: flex; align-items: center; gap: .7rem; }
+.pricing li svg { flex: none; }
+.pricing .included .allowances svg { color: var(--color-primary); }
+.pricing .exclusions { gap: .5rem 1.2rem; font-size: .92rem; color: var(--muted, var(--color-text-secondary)); }
+.pricing .exclusions li { gap: .35rem; }
+.pricing .plan ul {
+  flex-direction: column;
+  align-items: start;
+  font-size: .93rem;
+  margin: 0 0 1.45rem;
+  gap: .7rem;
+}
+.pricing .plan li svg { width: 18px; height: 18px; }
+.pricing .included a {
+  color: var(--color-primary);
+  border: 1px solid currentColor;
+  margin-top: 2rem;
+  padding: .95rem 1.35rem;
+}
+.pricing .included a:hover { background: var(--color-primary); color: white; }
+.pricing .plan-message { text-align: center; padding-block: 1rem 2rem; }
+.pricing .plan-message :is(button,a) {
+  margin-inline: .5rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  cursor: pointer;
+  text-decoration: underline;
+}
+@media (max-width: 791px) {
+  .pricing { max-width: 32rem; }
+  .pricing .plan, .pricing .loading-plans div { min-height: 0; border-radius: 1.55rem; }
+  .pricing .plan { padding: 1.8rem; }
+  .pricing .plan::after { inset: .6rem; border-radius: 1rem; }
+  .pricing .loading-plans div { height: 15rem; }
+  .pricing .plan h2 { font-size: clamp(1.2rem, 5.6vw, 1.6rem); }
+  .pricing .amount { margin: .95rem 0 1.25rem; }
+  .pricing .amount strong { font-size: clamp(1.85rem, 8.5vw, 2.6rem); }
+  .pricing .amount span { margin-top: .3rem; font-size: .9rem; }
+  .pricing .bonus { font-size: .76rem; margin: -.6rem 0 1rem; }
+  .pricing .plan button, .pricing .included a { font-size: .875rem; padding: .9rem .7rem; gap: .6rem; }
+  .pricing .included :is(.allowances,.exclusions) {
+    flex-direction: column;
+    align-items: start;
+    width: min(100%, 15rem);
+    margin-inline: auto;
+    text-align: left;
+  }
+  .pricing .exclusions { padding-top: 1.1rem; border-top: 1px dashed #aec3b3; }
+}
+@media (max-width: 365px) {
+  .pricing .plan { padding: 1.5rem 1.25rem; }
+  .pricing .spools { width: 35%; }
+  .pricing .plan button { font-size: .8rem; }
+}

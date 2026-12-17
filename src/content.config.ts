@@ -18,7 +18,7 @@ const blog = defineCollection({
     readTime: z.string(),
     author: z.string(),
     // URL distante (stock photo) le temps d'avoir de vraies photos d'atelier.
-    image: z.string().url(),
+    image: z.url(),
     tags: z.array(z.string()),
     featured: z.boolean().default(false),
   }),

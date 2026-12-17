@@ -1,0 +1,66 @@
+.registration-card {
+  padding: clamp(2rem, 3vw, 2.75rem);
+  border-radius: 2rem;
+  border: 1px solid #d7e1db;
+  box-shadow: 0 14px 48px -28px #073b2d40;
+  scroll-margin-top: 84px;
+}
+.registration-card .control select { appearance: none; cursor: pointer; padding-right: 2.2rem; }
+.registration-card :is(input,select) { scroll-margin-block: 7rem 4rem; }
+.registration-card select + svg { position: absolute; right: .85rem; }
+.registration-card .dial { font-weight: 600; border-right: 1px solid var(--line); padding-right: .65rem; }
+.registration-card .eye { display: grid; place-items: center; width: 3rem; height: 3rem; flex: none; }
+.registration-card .strength {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem;
+  margin-top: .45rem;
+  color: var(--muted);
+  font-size: .77rem;
+}
+.registration-card meter { margin-right: .5rem; width: 5rem; }
+.registration-card summary, .registration-card .recap button {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font-weight: 550;
+  font-size: .85rem;
+  color: var(--color-primary);
+  cursor: pointer;
+  min-height: 2.5rem;
+}
+.registration-card summary::-webkit-details-marker { display: none; }
+.registration-card details { margin: -.45rem 0 -.8rem; }
+.registration-card details[open] svg.lucide-plus { transform: rotate(45deg); }
+.registration-card details[open] { margin-bottom: 0; }
+.registration-card summary span { font-weight: 400; color: var(--muted); }
+.registration-card .login { margin-top: 1.25rem; }
+.registration-card .recap { background: #eff5ef; border-radius: 1rem; padding: .6rem 1rem 1rem; }
+.registration-card .recap header, .registration-card dl div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .6rem;
+  font-size: .9rem;
+}
+.registration-card .recap header { align-items: center; border-bottom: 1px dashed #b1c9b7; padding-bottom: .25rem; }
+.registration-card dl div { margin-top: .6rem; }
+.registration-card dt { color: var(--muted); flex-shrink: 0; }
+.registration-card dd { overflow-wrap: anywhere; font-weight: 550; text-align: right; }
+@media (max-width: 540px) {
+  .registration-card { padding: 1.55rem 1.2rem; border-radius: 1.5rem; }
+  .registration-card dl div { font-size: .84rem; flex-wrap: wrap; gap: .1rem .7rem; }
+  .registration-card dd { text-align: left; }
+}
+@media (max-width: 360px) {
+  .registration-card { padding-inline: .95rem; }
+  .registration-card summary { font-size: .78rem; }
+}
+@media (max-width: 540px) and (max-height: 810px) {
+  .registration-card { padding-block: 1.2rem; }
+  .registration-card .form-steps { margin-bottom: .9rem; }
+  .registration-card .form-body, .registration-card .pair { gap: .75rem; }
+  .registration-card .control :is(input,select) { height: 2.8rem; }
+}

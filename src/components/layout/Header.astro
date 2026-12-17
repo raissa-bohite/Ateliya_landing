@@ -1,4 +1,5 @@
 ---
+import Icon from "../ui/Icon.astro";
 import { NAV_LINKS } from "../../data/nav";
 
 interface Props {
@@ -9,9 +10,11 @@ interface Props {
    * dont le haut n'est pas une hero sombre plein écran.
    */
   transparentUntilScroll?: boolean;
+  /** Accueil avec la démonstration au défilement. */
+  adaptive?: boolean;
 }
 
-const { transparentUntilScroll = false } = Astro.props;
+const { transparentUntilScroll = false, adaptive = false } = Astro.props;
 ---
 
 <header
@@ -21,6 +24,7 @@ const { transparentUntilScroll = false } = Astro.props;
     { "is-scrolled": !transparentUntilScroll },
   ]}
   data-transparent={transparentUntilScroll}
+  data-adaptive={adaptive}
 >
   <div
     class="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5 lg:px-8"
@@ -46,6 +50,7 @@ const { transparentUntilScroll = false } = Astro.props;
         class="cta inline-flex h-9 items-center rounded-full px-4 text-xs font-semibold transition-colors"
       >
         S'inscrire
+        {adaptive && <Icon name="arrow-up-right" class="size-4" />}
       </a>
     </div>
 
@@ -123,6 +128,30 @@ const { transparentUntilScroll = false } = Astro.props;
   .site-header.is-scrolled .menu-btn {
     color: var(--color-primary-dark);
   }
+
+  .site-header[data-adaptive="true"] {
+    background: var(--paper);
+    box-shadow: none;
+  }
+  .site-header[data-adaptive="true"] > div:first-child {
+    width: var(--spread);
+    max-width: none;
+    padding-inline: 0;
+  }
+  .site-header[data-adaptive="true"] .wordmark {
+    font-size: 1.875rem;
+    letter-spacing: -.04em;
+  }
+  .site-header[data-adaptive="true"] img { mix-blend-mode: multiply; }
+  .site-header[data-adaptive="true"] .nav-link { color: var(--color-text); }
+  .site-header[data-adaptive="true"] .nav-link:hover { color: var(--color-primary); }
+  .site-header[data-adaptive="true"] .cta {
+    gap: 1rem;
+    height: 42px;
+    padding-inline: 1.25rem;
+    font-size: .875rem;
+  }
+  .site-header[data-adaptive="true"] .cta:hover { background: var(--color-primary-dark); }
 </style>
 
 <script>
@@ -138,11 +167,16 @@ const { transparentUntilScroll = false } = Astro.props;
 
   const toggle = document.getElementById("menu-toggle");
   const menu = document.getElementById("mobile-menu");
-  toggle?.addEventListener("click", () => {
-    const isOpen = menu?.classList.toggle("hidden") === false;
+  const setOpen = (isOpen: boolean) => {
+    if (!toggle || !menu) return;
+    menu.classList.toggle("hidden", !isOpen);
     toggle.setAttribute("aria-expanded", String(isOpen));
     toggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
     toggle.querySelector(".menu-open")?.classList.toggle("hidden", isOpen);
     toggle.querySelector(".menu-close")?.classList.toggle("hidden", !isOpen);
+  };
+  toggle?.addEventListener("click", () => setOpen(menu?.classList.contains("hidden") ?? false));
+  menu?.addEventListener("click", (event) => {
+    if (event.target instanceof Element && event.target.closest("a")) setOpen(false);
   });
 </script>

@@ -1,0 +1,129 @@
+.ateliya-form {
+  --muted: #476355;
+  --line: #c9d8ce;
+  --mint: #e7f2e8;
+  min-width: 0;
+  color: var(--color-primary-dark);
+  background: var(--color-card);
+  font-size: .94rem;
+}
+.ateliya-form .form-steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.7rem;
+}
+.form-steps li {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  color: var(--muted);
+  font-weight: 550;
+  font-size: .81rem;
+}
+.form-steps li:not(:last-child) { flex: 1; }
+.form-steps li:not(:last-child)::after {
+  content: "";
+  flex: 1;
+  margin: 0 .65rem 0 .25rem;
+  border-top: 1px dashed #9fb4a7;
+}
+.form-steps li span {
+  display: grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  font-weight: 650;
+}
+.form-steps [aria-current], .form-steps li.done { color: var(--color-primary); font-weight: 650; }
+.form-steps [aria-current] span { background: var(--color-primary); color: white; border-color: var(--color-primary); }
+.form-steps .done span { background: var(--mint); border-color: transparent; }
+.ateliya-form h2, .ateliya-form h3 {
+  font: 600 clamp(1.7rem, 2.25vw, 2.2rem)/1.1 var(--display);
+  letter-spacing: -.045em;
+  outline: none;
+}
+.ateliya-form .hint { color: var(--muted); line-height: 1.55; font-size: .91rem; margin-top: .5rem; }
+.ateliya-form .form-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.12rem; margin-top: 1.45rem; }
+.ateliya-form .pair { display: grid; grid-template-columns: 1fr 1.2fr; gap: .85rem; }
+.ateliya-form .field { min-width: 0; }
+.ateliya-form .field > label, .ateliya-form legend {
+  display: block;
+  font-size: .85rem;
+  line-height: 1.35;
+  font-weight: 600;
+  margin-bottom: .48rem;
+}
+.ateliya-form .control {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: .68rem;
+  border: 1px solid #bdcfc3;
+  border-radius: .95rem;
+  background: white;
+  padding-left: .95rem;
+  color: var(--muted);
+  transition: box-shadow .2s, border-color .2s;
+}
+.ateliya-form .control > svg { flex: none; pointer-events: none; }
+.ateliya-form .control :is(input,select) {
+  width: 100%;
+  min-width: 0;
+  font-size: 1rem;
+  line-height: 1.45;
+  height: 3rem;
+  padding-right: .8rem;
+  color: var(--color-primary-dark);
+  outline: none;
+}
+.ateliya-form input::placeholder { color: #74847c; font-size: .91rem; }
+.ateliya-form .control:focus-within { border-color: var(--color-primary); box-shadow: 0 0 0 3px #0c5e3f20; }
+.ateliya-form .control:has([aria-invalid="true"]) { border-color: var(--color-danger); }
+.ateliya-form .field-error, .ateliya-form .alert {
+  color: var(--color-danger);
+  margin-top: .4rem;
+  font-size: .83rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.ateliya-form .alert { background: #fff0eb; padding: .85rem; border-radius: .85rem; }
+.ateliya-form .form-actions { display: flex; align-items: center; gap: 1rem; margin-top: 1.35rem; }
+.ateliya-form button { cursor: pointer; }
+.ateliya-form button:disabled { cursor: wait; opacity: .65; }
+.ateliya-form .primary, .ateliya-form .previous {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .85rem;
+  font-weight: 600;
+  border-radius: 2rem;
+  padding: .86rem 1.25rem;
+  font-size: .94rem;
+  min-height: 3.15rem;
+  transition: background .2s;
+}
+.ateliya-form .primary { background: var(--color-primary); color: white; flex: 1; }
+.ateliya-form .primary:hover:not(:disabled) { background: #073b2d; }
+.ateliya-form .previous { color: var(--color-primary); padding-inline: .65rem; font-size: .87rem; gap: .4rem; }
+.ateliya-form .previous:hover { background: var(--mint); }
+.ateliya-form .text-link { color: var(--color-primary); font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+.ateliya-form .note { font-size: .86rem; text-align: center; color: var(--muted); }
+.ateliya-form .result { display: grid; justify-items: center; gap: 1.1rem; text-align: center; }
+.ateliya-form .result > svg { color: var(--color-primary); }
+@media (max-width: 540px), (min-width: 901px) and (max-width: 1100px) {
+  .ateliya-form .form-steps { margin-bottom: 1.3rem; align-items: start; }
+  .form-steps li { flex-direction: column; gap: .35rem; position: relative; font-size: .73rem; width: 33.33%; }
+  .form-steps li:not(:last-child)::after { position: absolute; width: calc(100% - 2.75rem); top: .9rem; left: calc(50% + 1.375rem); margin: 0; }
+  .ateliya-form .form-body { gap: .95rem; margin-top: 1.1rem; }
+  .ateliya-form .pair { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
+  .ateliya-form .form-actions { gap: .65rem; margin-top: 1.1rem; }
+  .ateliya-form .primary { padding-inline: .85rem; gap: .6rem; font-size: .88rem; }
+  .ateliya-form .previous { padding-inline: .2rem; font-size: .82rem; }
+}
+@media (max-width: 380px) {
+  .ateliya-form .form-actions:has(.previous) { flex-direction: column-reverse; gap: 0; }
+  .ateliya-form .form-actions button { width: 100%; }
+}

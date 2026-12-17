@@ -1,0 +1,710 @@
+[
+  {
+    "id": 1,
+    "question": "Qu'est-ce qu'Ateliya ?",
+    "answer": "Ateliya est une application de gestion pensée pour les ateliers de couture et les boutiques de mode. Elle réunit au même endroit vos ventes, vos commandes clients, les mesures, le stock, la caisse, les dépenses, votre équipe et la paie. Elle fonctionne sur téléphone et sur ordinateur.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 2,
+    "question": "À qui s'adresse Ateliya ?",
+    "answer": "Aux couturiers et couturières, aux stylistes, aux ateliers de confection, aux boutiques de prêt-à-porter et de tissus, qu'ils travaillent seuls ou avec une équipe. Si vous prenez des mesures, vendez des articles ou suivez des commandes, Ateliya est faite pour vous.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 3,
+    "question": "Quels problèmes Ateliya résout-elle ?",
+    "answer": "Fini le cahier qui se perd, les mesures introuvables, les commandes oubliées et les comptes de fin de mois approximatifs. Ateliya garde l'historique de vos clients, vous rappelle les livraisons à faire, suit votre stock et vous montre combien vous gagnez réellement.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 4,
+    "question": "Sur quels appareils puis-je utiliser Ateliya ?",
+    "answer": "Sur téléphone avec l'application mobile, et sur ordinateur, tablette ou téléphone avec la version web. Vos données sont synchronisées : ce que vous saisissez sur un appareil apparaît sur les autres.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 5,
+    "question": "Faut-il une connexion internet pour utiliser Ateliya ?",
+    "answer": "Oui, une connexion est nécessaire pour enregistrer et synchroniser vos données. Une connexion mobile ordinaire suffit : l'application est conçue pour consommer peu de données.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 6,
+    "question": "Ai-je besoin d'être à l'aise avec l'informatique ?",
+    "answer": "Non. Ateliya est conçue pour être simple : chaque écran correspond à un geste de votre quotidien (vendre, prendre des mesures, encaisser). Et notre équipe peut vous accompagner pour la première prise en main.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 7,
+    "question": "Puis-je utiliser Ateliya si je travaille seul(e) ?",
+    "answer": "Oui. Vous pouvez l'utiliser en solo pour suivre vos clients, vos commandes et votre caisse, puis ajouter des employés ou des ouvriers quand votre activité grandit.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 8,
+    "question": "Dans quels pays Ateliya est-elle disponible ?",
+    "answer": "Ateliya est actuellement disponible en Côte d'Ivoire, au Bénin, au Mali et au Sénégal, et s'ouvre progressivement à d'autres pays d'Afrique. Les tarifs de l'abonnement sont exprimés en XOF (franc CFA). Contactez-nous pour connaître l'offre dans votre pays.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 9,
+    "question": "La version web remplace-t-elle l'application mobile ?",
+    "answer": "Elles se complètent. L'application mobile est idéale au quotidien et pour l'impression Bluetooth ; la version web est pratique pour travailler sur un grand écran, consulter vos statistiques et gérer votre catalogue.",
+    "category": "Découvrir Ateliya"
+  },
+  {
+    "id": 10,
+    "question": "Comment créer mon compte Ateliya ?",
+    "answer": "Téléchargez l'application ou ouvrez la version web, puis choisissez « Créer un compte ». Renseignez votre nom, votre numéro de téléphone, votre adresse e-mail, un mot de passe et le nom de votre entreprise. Votre espace est créé immédiatement.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 11,
+    "question": "L'inscription est-elle payante ?",
+    "answer": "Non, l'inscription est gratuite et vous bénéficiez d'un mois d'essai pour découvrir Ateliya sans payer. Passé ce mois, vous choisissez l'abonnement qui vous convient, à partir de 2 000 XOF par mois.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 12,
+    "question": "Par quoi commencer une fois connecté(e) ?",
+    "answer": "Dans cet ordre : 1) complétez les informations de votre entreprise, 2) créez votre boutique ou votre atelier, 3) ajoutez vos modèles ou vos types de mesures, 4) enregistrez votre premier client, 5) faites votre première vente ou commande. Un espace bien configuré se pilote beaucoup plus facilement.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 13,
+    "question": "Comment installer l'application mobile ?",
+    "answer": "Recherchez « Ateliya » sur le store de votre téléphone, installez l'application puis connectez-vous avec votre compte. Si vous avez besoin du lien d'installation, demandez-le à notre service client.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 14,
+    "question": "Comment installer la version web comme une application ?",
+    "answer": "Ouvrez la version web dans Chrome ou Safari. Une fenêtre vous propose d'installer Ateliya sur l'écran d'accueil. Sinon, utilisez le menu du navigateur puis « Ajouter à l'écran d'accueil » (téléphone) ou « Installer l'application » (ordinateur).",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 15,
+    "question": "Comment compléter le profil de mon entreprise ?",
+    "answer": "Ouvrez « Structure » ou « Profil » et renseignez le nom, le téléphone, l'adresse, le pays et le logo. Ces informations apparaissent sur vos reçus et facilitent l'accompagnement par notre équipe.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 16,
+    "question": "Puis-je changer la langue ou le thème de l'application ?",
+    "answer": "Oui. Le sélecteur en haut de l'écran permet de changer de langue, et le bouton soleil/lune bascule entre le mode clair et le mode sombre. Le mode sombre est activé par défaut et votre choix est mémorisé.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 17,
+    "question": "Mes données de test peuvent-elles être supprimées avant de commencer pour de bon ?",
+    "answer": "Oui. Vous pouvez supprimer ou modifier les ventes, clients et articles saisis en essai. En cas de doute, notre service client peut vous aider à repartir proprement.",
+    "category": "Créer son compte et démarrer"
+  },
+  {
+    "id": 18,
+    "question": "Combien coûte Ateliya ?",
+    "answer": "L'abonnement démarre à 2 000 XOF par mois. Vous pouvez aussi choisir l'abonnement annuel, plus avantageux.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 19,
+    "question": "Quel est le prix de l'abonnement annuel ?",
+    "answer": "L'abonnement annuel est actuellement à 22 000 XOF au lieu de 24 000 XOF (12 mois à 2 000 XOF). C'est le tarif de la promotion en cours : vous économisez 2 000 XOF et vous n'avez plus à penser au renouvellement pendant un an.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 20,
+    "question": "Quelle différence entre l'abonnement mensuel et annuel ?",
+    "answer": "Les fonctions sont les mêmes. Le mensuel (2 000 XOF) offre de la souplesse ; l'annuel (22 000 XOF en promotion) revient moins cher sur l'année.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 21,
+    "question": "La promotion sur l'abonnement annuel est-elle limitée dans le temps ?",
+    "answer": "Oui, c'est une offre promotionnelle. Les tarifs peuvent évoluer à la fin de la promotion : profitez-en dès maintenant pour bloquer le prix sur 12 mois.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 22,
+    "question": "Y a-t-il une formule gratuite ?",
+    "answer": "Oui : tout nouveau compte profite d'un mois d'essai gratuit, activé automatiquement à l'inscription. À la fin de cette période, vous choisissez un abonnement (2 000 XOF par mois, ou 22 000 XOF par an en promotion) pour continuer à utiliser toutes les fonctions.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 23,
+    "question": "Que comprend l'abonnement ?",
+    "answer": "L'accès aux fonctions de gestion d'Ateliya : ventes, commandes, mesures, stock, caisse, dépenses, personnel et statistiques, selon le forfait choisi. Le détail de chaque forfait (nombre de boutiques, de collaborateurs, etc.) est affiché dans l'écran « Abonnements ».",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 24,
+    "question": "Les tarifs sont-ils les mêmes dans tous les pays ?",
+    "answer": "Les tarifs de l'abonnement sont exprimés en XOF (franc CFA) : 2 000 XOF par mois, ou 22 000 XOF par an en promotion. Si l'offre évolue selon les pays, le tarif applicable à votre compte est toujours affiché dans l'écran « Abonnements ».",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 25,
+    "question": "Que se passe-t-il à la fin de mon abonnement ?",
+    "answer": "Certaines fonctions ne sont plus disponibles tant que vous n'avez pas renouvelé (c'est aussi le cas à la fin du mois d'essai). Dès le renouvellement, vous retrouvez votre espace. Nous vous envoyons un rappel avant l'échéance pour que vous ne soyez pas pris(e) au dépourvu.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 26,
+    "question": "Comment renouveler mon abonnement ?",
+    "answer": "Ouvrez l'écran « Abonnements », choisissez votre forfait (mensuel ou annuel) et payez par Mobile Money. Le renouvellement est pris en compte dès la confirmation du paiement.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 27,
+    "question": "Puis-je passer de l'abonnement mensuel à l'annuel ?",
+    "answer": "Oui, à tout moment : choisissez simplement le forfait annuel dans l'écran « Abonnements » lors de votre prochain paiement.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 28,
+    "question": "Comment connaître la date de fin de mon abonnement ?",
+    "answer": "Elle est affichée dans l'écran « Abonnements », avec le forfait en cours et l'historique de vos paiements.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 29,
+    "question": "Puis-je avoir une facture ou un reçu de mon abonnement ?",
+    "answer": "Chaque paiement apparaît dans votre historique de transactions. Pour une facture détaillée, contactez notre service client.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 30,
+    "question": "Y a-t-il des frais cachés ?",
+    "answer": "Non. Le prix de l'abonnement est celui affiché. Seul le matériel optionnel (comme l'imprimante) est facturé en plus si vous le commandez.",
+    "category": "Tarifs et abonnement"
+  },
+  {
+    "id": 31,
+    "question": "Quels moyens de paiement sont acceptés ?",
+    "answer": "Le paiement se fait par Mobile Money : Orange Money, MTN Mobile Money, Moov Money et Wave.",
+    "category": "Paiement"
+  },
+  {
+    "id": 32,
+    "question": "Comment payer mon abonnement par Mobile Money ?",
+    "answer": "Dans « Abonnements », choisissez votre forfait, sélectionnez votre opérateur, saisissez votre numéro et validez. Vous recevez ensuite la demande de confirmation sur votre téléphone ; confirmez avec votre code secret.",
+    "category": "Paiement"
+  },
+  {
+    "id": 33,
+    "question": "Mon paiement est passé mais mon abonnement n'est pas activé, que faire ?",
+    "answer": "Patientez quelques minutes puis rafraîchissez l'application. Si rien ne change, contactez notre service client avec la référence de la transaction reçue par SMS : nous vérifions et activons votre abonnement.",
+    "category": "Paiement"
+  },
+  {
+    "id": 34,
+    "question": "Mon paiement a échoué, serai-je débité(e) ?",
+    "answer": "En cas d'échec, votre compte Mobile Money n'est normalement pas débité. Si un montant a été prélevé sans activation de l'abonnement, contactez le service client avec la référence de la transaction.",
+    "category": "Paiement"
+  },
+  {
+    "id": 35,
+    "question": "Puis-je payer pour quelqu'un d'autre ?",
+    "answer": "Oui, vous pouvez régler l'abonnement depuis n'importe quel numéro Mobile Money. L'abonnement est activé sur le compte Ateliya concerné.",
+    "category": "Paiement"
+  },
+  {
+    "id": 36,
+    "question": "Le paiement est-il sécurisé ?",
+    "answer": "Oui. Le paiement est traité par votre opérateur Mobile Money. Ateliya ne connaît ni ne conserve votre code secret.",
+    "category": "Paiement"
+  },
+  {
+    "id": 37,
+    "question": "Comment enregistrer une vente ?",
+    "answer": "Ouvrez « Ventes », ajoutez les articles (depuis le catalogue ou en scannant un code-barres), ajustez les quantités et la remise éventuelle, choisissez le client si besoin puis validez le paiement. Le reçu est généré automatiquement.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 38,
+    "question": "Comment envoyer un reçu à mon client ?",
+    "answer": "Après la vente, utilisez « Partager » pour envoyer le reçu en PDF, par exemple sur WhatsApp. Vous pouvez aussi le retrouver et le renvoyer plus tard depuis l'historique des ventes.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 39,
+    "question": "Puis-je imprimer mes reçus ?",
+    "answer": "Oui. Depuis l'application mobile, vous pouvez imprimer vos reçus sur une imprimante de tickets Bluetooth. Ateliya propose une imprimante à 21 000 XOF en Côte d'Ivoire.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 40,
+    "question": "Comment fonctionnent les codes-barres ?",
+    "answer": "Chaque modèle de boutique possède un code-barres que vous pouvez afficher et imprimer pour l'étiqueter. En caisse, scannez-le pour ajouter l'article instantanément à la vente.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 41,
+    "question": "Comment ajouter un article à ma boutique ?",
+    "answer": "Dans « Modèles boutique », créez l'article avec son nom, son prix, sa photo et sa quantité en stock. Il devient immédiatement disponible à la vente.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 42,
+    "question": "Puis-je gérer plusieurs boutiques ?",
+    "answer": "Oui, selon votre forfait. Utilisez le sélecteur boutique/atelier en haut de l'écran pour passer de l'une à l'autre : ventes, stock et caisse sont suivis séparément.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 43,
+    "question": "Comment appliquer une remise ?",
+    "answer": "Au moment de la vente, saisissez la remise sur la ligne de l'article. Le total, la remise et le net à payer apparaissent clairement sur le reçu.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 44,
+    "question": "Puis-je vendre à crédit ou encaisser en plusieurs fois ?",
+    "answer": "Oui. Vous pouvez enregistrer un paiement partiel et suivre le solde restant dû par client, puis encaisser les versements suivants.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 45,
+    "question": "Comment retrouver une ancienne vente ?",
+    "answer": "Dans l'historique des ventes, recherchez par client, référence ou date. Ouvrez la vente pour voir son détail et renvoyer le reçu.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 46,
+    "question": "Comment corriger une erreur dans une vente ?",
+    "answer": "Ouvrez la vente depuis l'historique. Selon vos droits, vous pouvez la modifier ou l'annuler. En cas de doute sur la caisse, contactez le service client.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 47,
+    "question": "Les ventes mettent-elles le stock à jour automatiquement ?",
+    "answer": "Oui. Chaque vente diminue la quantité disponible de l'article concerné, et chaque ravitaillement l'augmente.",
+    "category": "Ventes et boutique"
+  },
+  {
+    "id": 48,
+    "question": "Comment ajouter un client ?",
+    "answer": "Ouvrez « Clients » puis « Nouveau client » et renseignez son nom et son téléphone. Vous pouvez aussi le créer directement au moment d'une vente ou d'une commande.",
+    "category": "Clients"
+  },
+  {
+    "id": 49,
+    "question": "Que contient la fiche d'un client ?",
+    "answer": "Ses coordonnées, ses mesures, ses commandes, ses achats et les montants qu'il vous doit éventuellement. Tout son historique est au même endroit.",
+    "category": "Clients"
+  },
+  {
+    "id": 50,
+    "question": "Puis-je contacter un client depuis l'application ?",
+    "answer": "Oui. Depuis la fiche client, vous pouvez l'appeler ou lui écrire sur WhatsApp, par exemple pour lui annoncer que sa tenue est prête.",
+    "category": "Clients"
+  },
+  {
+    "id": 51,
+    "question": "Comment retrouver un client rapidement ?",
+    "answer": "Utilisez la barre de recherche : tapez une partie du nom ou du numéro de téléphone.",
+    "category": "Clients"
+  },
+  {
+    "id": 52,
+    "question": "Puis-je supprimer un client ?",
+    "answer": "Oui, depuis sa fiche, selon vos droits. Si le client a un historique, nous vous recommandons de le conserver pour garder la cohérence de vos comptes.",
+    "category": "Clients"
+  },
+  {
+    "id": 53,
+    "question": "Comment prendre les mesures d'un client ?",
+    "answer": "Ouvrez « Mesures », choisissez le client puis le type de mesure (robe, pantalon, chemise…) et renseignez chaque dimension. Elles restent enregistrées dans sa fiche pour toutes ses commandes futures.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 54,
+    "question": "Puis-je créer mes propres types de mesures ?",
+    "answer": "Oui. Dans « Types de mesure », créez vos propres modèles et choisissez l'ordre d'affichage des dimensions pour qu'il corresponde à votre façon de travailler.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 55,
+    "question": "Comment créer une commande d'atelier ?",
+    "answer": "Ouvrez « Commandes » puis « Nouvelle commande ». Choisissez le client, les mesures, le modèle, la date de livraison, le prix et l'avance éventuelle. L'assistant vous guide étape par étape.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 56,
+    "question": "Comment suivre l'avancement des travaux ?",
+    "answer": "L'accueil de l'atelier affiche les compteurs « Travaux en cours » et « Travaux terminés ». Dans « Commandes », chaque commande avance de statut en statut jusqu'à la livraison.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 57,
+    "question": "Comment marquer une commande comme livrée ?",
+    "answer": "Ouvrez la commande terminée et utilisez l'action de livraison. Si un solde reste à payer, enregistrez le paiement au même moment.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 58,
+    "question": "Puis-je encaisser une avance sur une commande ?",
+    "answer": "Oui. Enregistrez une avance à la création de la commande puis des versements successifs. Le solde restant est visible à tout moment.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 59,
+    "question": "Comment ne plus oublier une date de livraison ?",
+    "answer": "Chaque commande porte sa date de livraison prévue. Les commandes à livrer sont mises en avant pour que vous puissiez planifier votre semaine.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 60,
+    "question": "Puis-je ajouter une photo du modèle à une commande ?",
+    "answer": "Oui. Vous pouvez joindre une photo de référence au modèle choisi pour que l'ouvrier et le client parlent de la même tenue.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 61,
+    "question": "Puis-je attribuer une commande à un ouvrier ?",
+    "answer": "Oui. Vous pouvez affecter les travaux à vos ouvriers, ce qui permet de suivre qui fait quoi et de calculer la paie en conséquence.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 62,
+    "question": "Comment modifier les mesures d'un client ?",
+    "answer": "Ouvrez la fiche du client ou l'écran « Mesures », sélectionnez la prise de mesures concernée et modifiez les valeurs. Une nouvelle prise de mesures peut aussi être ajoutée pour garder l'historique.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 63,
+    "question": "Quelle différence entre un modèle d'atelier et un article de boutique ?",
+    "answer": "Un modèle d'atelier sert à la confection sur mesure (vous le cousez pour un client). Un article de boutique est un produit prêt à vendre, avec stock et code-barres.",
+    "category": "Atelier, commandes et mesures"
+  },
+  {
+    "id": 64,
+    "question": "Comment suivre mon stock ?",
+    "answer": "Dans « Stock », vous voyez la quantité disponible de chaque article. Elle baisse à chaque vente et augmente à chaque ravitaillement enregistré.",
+    "category": "Stock et approvisionnement"
+  },
+  {
+    "id": 65,
+    "question": "Comment enregistrer un ravitaillement ?",
+    "answer": "Ouvrez « Ravitaillements », ajoutez les articles reçus avec leur quantité puis validez. Le stock est mis à jour immédiatement.",
+    "category": "Stock et approvisionnement"
+  },
+  {
+    "id": 66,
+    "question": "Serai-je alerté quand un article est bientôt épuisé ?",
+    "answer": "Oui. Ateliya signale les articles dont le stock est faible pour que vous réapprovisionniez à temps.",
+    "category": "Stock et approvisionnement"
+  },
+  {
+    "id": 67,
+    "question": "Que faire si le stock affiché ne correspond pas à la réalité ?",
+    "answer": "Faites un ravitaillement ou un ajustement pour corriger la quantité, puis vérifiez l'historique des mouvements pour comprendre l'écart.",
+    "category": "Stock et approvisionnement"
+  },
+  {
+    "id": 68,
+    "question": "Puis-je gérer le stock de plusieurs boutiques séparément ?",
+    "answer": "Oui. Chaque boutique a son propre stock ; changez de boutique avec le sélecteur en haut de l'écran.",
+    "category": "Stock et approvisionnement"
+  },
+  {
+    "id": 69,
+    "question": "À quoi sert la caisse ?",
+    "answer": "Elle regroupe vos entrées (ventes, acomptes, paiements de commandes) et vos sorties (dépenses, charges, paie). Vous voyez à tout moment la situation financière de votre boutique ou atelier.",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 70,
+    "question": "Comment enregistrer une dépense ?",
+    "answer": "Dans « Dépenses », choisissez le type (tissu, transport, loyer, électricité…), saisissez le montant et la date. Vous pouvez créer vos propres types de dépenses.",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 71,
+    "question": "Que sont les charges ?",
+    "answer": "Ce sont vos dépenses régulières (loyer, électricité, abonnements…). Vous les enregistrez une fois et les réutilisez pour pré-remplir vos dépenses sans tout ressaisir.",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 72,
+    "question": "Où voir combien j'ai gagné ce mois-ci ?",
+    "answer": "Dans « Statistiques » : ventes, commandes, dépenses et résultat par période (jour, mois, année).",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 73,
+    "question": "Comment connaître mes meilleurs articles et clients ?",
+    "answer": "L'écran « Statistiques » met en avant vos articles les plus vendus et vos clients les plus fidèles pour orienter vos achats et vos relances.",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 74,
+    "question": "Puis-je exporter mes données ?",
+    "answer": "Oui, certains écrans permettent d'exporter les listes (par exemple en Excel) pour les partager avec votre comptable.",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 75,
+    "question": "Mes ventes et mes dépenses se compensent-elles dans la caisse ?",
+    "answer": "Oui. Le solde de la caisse tient compte de toutes les entrées et sorties enregistrées sur la période.",
+    "category": "Caisse, dépenses et statistiques"
+  },
+  {
+    "id": 76,
+    "question": "Comment ajouter un employé ?",
+    "answer": "Dans « Personnel », créez l'employé avec son nom, son téléphone et son rôle. Il peut recevoir un accès à l'application selon les droits que vous lui donnez.",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 77,
+    "question": "Quelle différence entre un employé et un ouvrier ?",
+    "answer": "Un employé travaille en boutique ou à la gestion (vente, caisse). Un ouvrier travaille à l'atelier (couture, finitions) et peut être suivi par le pointage et payé selon les travaux.",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 78,
+    "question": "Comment fonctionne le pointage ?",
+    "answer": "Le pointage enregistre les jours et heures de présence de vos ouvriers. Ces données servent ensuite de base au calcul de la paie.",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 79,
+    "question": "Comment calculer et payer la paie ?",
+    "answer": "Dans « Paie », choisissez la période : le calcul s'appuie sur le pointage et les travaux réalisés. Validez ensuite le paiement, qui est enregistré dans la caisse.",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 80,
+    "question": "Mes employés voient-ils toutes mes données ?",
+    "answer": "Non. Les droits dépendent du profil donné à chacun. Le propriétaire garde la main sur les réglages, l'abonnement et les données financières.",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 81,
+    "question": "Combien de collaborateurs puis-je ajouter ?",
+    "answer": "Cela dépend de votre forfait. Le nombre de collaborateurs inclus est indiqué dans l'écran « Abonnements ».",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 82,
+    "question": "Puis-je retirer l'accès à un employé qui part ?",
+    "answer": "Oui. Désactivez son compte depuis « Personnel » : il ne pourra plus se connecter, et l'historique de ses actions est conservé.",
+    "category": "Équipe, pointage et paie"
+  },
+  {
+    "id": 83,
+    "question": "Qu'est-ce qu'Ateliya Mall ?",
+    "answer": "C'est la place de marché en ligne d'Ateliya. Vous y présentez vos articles et vos créations à de nouveaux clients, sans avoir à créer un site web.",
+    "category": "Ateliya Mall"
+  },
+  {
+    "id": 84,
+    "question": "Comment publier mes articles sur le Mall ?",
+    "answer": "Le Mall est inclus dans votre abonnement : choisissez les articles de votre boutique à mettre en ligne avec leur photo, leur prix et leur description.",
+    "category": "Ateliya Mall"
+  },
+  {
+    "id": 85,
+    "question": "Comment recevoir les commandes du Mall ?",
+    "answer": "Les commandes passées sur le Mall apparaissent dans votre application et vous êtes notifié(e). Vous contactez ensuite le client pour la remise ou la livraison.",
+    "category": "Ateliya Mall"
+  },
+  {
+    "id": 86,
+    "question": "Le Mall est-il inclus dans tous les forfaits ?",
+    "answer": "Oui. Actuellement, l'accès au Mall est inclus dans tous les abonnements, sans supplément. À l'avenir, certaines options du Mall pourront varier selon le forfait : le détail de votre forfait est toujours indiqué dans l'écran « Abonnements ».",
+    "category": "Ateliya Mall"
+  },
+  {
+    "id": 87,
+    "question": "Puis-je faire connaître ma boutique sur le Mall ?",
+    "answer": "Oui. Des publicités et mises en avant sont proposées pour gagner en visibilité. Contactez le service client pour connaître les formules disponibles.",
+    "category": "Ateliya Mall"
+  },
+  {
+    "id": 88,
+    "question": "Comment retirer un article du Mall ?",
+    "answer": "Dépubliez simplement l'article depuis votre espace : il n'est plus visible sur la vitrine mais reste dans votre catalogue.",
+    "category": "Ateliya Mall"
+  },
+  {
+    "id": 89,
+    "question": "Ateliya vend-elle des imprimantes ?",
+    "answer": "Oui. Ateliya propose une imprimante de tickets pour imprimer vos reçus directement en boutique, à 21 000 XOF en Côte d'Ivoire.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 90,
+    "question": "Combien coûte l'imprimante Ateliya ?",
+    "answer": "21 000 XOF en Côte d'Ivoire. Contactez notre service client pour connaître les conditions de livraison ou de retrait.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 91,
+    "question": "Comment connecter l'imprimante à l'application ?",
+    "answer": "Dans l'application mobile, activez le Bluetooth de votre téléphone, associez l'imprimante, puis sélectionnez-la dans les réglages d'impression. Vous pourrez ensuite imprimer le reçu depuis le détail d'une vente.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 92,
+    "question": "Puis-je commander l'imprimante en même temps que l'abonnement ?",
+    "answer": "Oui. Contactez le service client pour commander l'imprimante et activer votre abonnement (2 000 XOF par mois, ou 22 000 XOF par an en promotion) en une seule démarche.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 93,
+    "question": "Mon imprimante n'imprime pas, que faire ?",
+    "answer": "Vérifiez qu'elle est allumée, chargée, qu'il reste du papier, que le Bluetooth du téléphone est activé et que l'imprimante est bien sélectionnée dans l'application. Si le problème persiste, contactez-nous.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 94,
+    "question": "Quelle taille de papier utilise l'imprimante ?",
+    "answer": "Elle utilise des rouleaux de papier thermique pour tickets, faciles à trouver. Aucune encre n'est nécessaire.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 95,
+    "question": "Proposez-vous une formation ou un accompagnement ?",
+    "answer": "Oui. Notre service client peut vous aider à configurer votre entreprise et à prendre en main l'application. N'hésitez pas à demander un rendez-vous.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 96,
+    "question": "Existe-t-il d'autres services Ateliya ?",
+    "answer": "Oui : la vitrine en ligne Ateliya Mall, des campagnes de visibilité et l'accompagnement par notre équipe. Renseignez-vous auprès de nous pour connaître l'offre dans votre pays.",
+    "category": "Matériel et services"
+  },
+  {
+    "id": 97,
+    "question": "J'ai oublié mon mot de passe, que faire ?",
+    "answer": "Sur l'écran de connexion, choisissez « Mot de passe oublié » et suivez les instructions reçues. Si vous ne recevez rien, contactez le service client.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 98,
+    "question": "Comment changer mon mot de passe ?",
+    "answer": "Ouvrez « Profil » puis la section dédiée au mot de passe, saisissez l'ancien puis le nouveau mot de passe et validez.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 99,
+    "question": "Mes données sont-elles en sécurité ?",
+    "answer": "Oui. L'accès est protégé par votre compte et votre mot de passe, et vos données sont enregistrées sur nos serveurs. Ne communiquez jamais votre mot de passe.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 100,
+    "question": "Que se passe-t-il si je change de téléphone ?",
+    "answer": "Installez Ateliya sur le nouveau téléphone et connectez-vous avec le même compte : vous retrouvez toutes vos données.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 101,
+    "question": "Puis-je utiliser mon compte sur plusieurs appareils ?",
+    "answer": "Oui. Vous pouvez vous connecter depuis votre téléphone et votre ordinateur ; les données restent synchronisées.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 102,
+    "question": "Comment modifier mes informations personnelles ?",
+    "answer": "Dans « Profil », modifiez votre nom, votre téléphone, votre adresse e-mail ou votre photo, puis enregistrez.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 103,
+    "question": "Comment supprimer mon compte ?",
+    "answer": "Contactez notre service client depuis l'adresse ou le numéro associé à votre compte. Nous vous accompagnons et vous informons sur le sort de vos données.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 104,
+    "question": "Qui peut voir mes données ?",
+    "answer": "Seuls vous et les personnes à qui vous donnez accès (vos employés, selon leurs droits). Ateliya ne vend pas vos données.",
+    "category": "Compte, sécurité et confidentialité"
+  },
+  {
+    "id": 105,
+    "question": "Comment contacter le service client ?",
+    "answer": "Écrivez-nous depuis la rubrique d'aide de l'application ou contactez-nous par téléphone ou WhatsApp. Notre équipe peut aussi vous rappeler pour vous aider à configurer votre entreprise.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 106,
+    "question": "Puis-je demander un rendez-vous avec un conseiller ?",
+    "answer": "Oui. Demandez un rendez-vous au service client : un conseiller vous accompagne pour la configuration ou la formation de votre équipe.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 107,
+    "question": "Comment signaler un problème ou un bug ?",
+    "answer": "Contactez le service client en décrivant ce que vous faisiez et le message affiché (une capture d'écran aide beaucoup). Nous traitons chaque demande sous forme de ticket.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 108,
+    "question": "Comment proposer une amélioration ?",
+    "answer": "Écrivez-nous : vos idées nous aident à faire évoluer Ateliya. Beaucoup de fonctions sont nées de demandes de nos utilisateurs.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 109,
+    "question": "Comment fonctionne le parrainage ?",
+    "answer": "Partagez votre code de parrainage depuis l'application. Lorsque la personne s'inscrit avec ce code puis s'abonne, vous bénéficiez des avantages du programme de parrainage.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 110,
+    "question": "Où trouver mon code de parrainage ?",
+    "answer": "Il est disponible dans votre espace, dans la rubrique dédiée au parrainage. Vous pouvez le partager par WhatsApp ou SMS.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 111,
+    "question": "Ateliya a-t-elle un groupe d'utilisateurs ?",
+    "answer": "Oui, nous animons une communauté WhatsApp où nous partageons les liens utiles, les nouveautés et les astuces. Demandez le lien au service client.",
+    "category": "Assistance et parrainage"
+  },
+  {
+    "id": 112,
+    "question": "L'application ne se connecte pas, que faire ?",
+    "answer": "Vérifiez votre connexion internet, puis votre identifiant et votre mot de passe. Fermez et rouvrez l'application. Si le problème persiste, contactez le service client.",
+    "category": "Dépannage"
+  },
+  {
+    "id": 113,
+    "question": "Mes données ne se mettent pas à jour, pourquoi ?",
+    "answer": "Vérifiez votre connexion internet puis tirez l'écran vers le bas pour actualiser. Si l'information reste ancienne, déconnectez-vous puis reconnectez-vous.",
+    "category": "Dépannage"
+  },
+  {
+    "id": 114,
+    "question": "L'application est lente, comment l'améliorer ?",
+    "answer": "Vérifiez la qualité de votre connexion, fermez les autres applications et mettez Ateliya à jour. Sur la version web, actualisez la page.",
+    "category": "Dépannage"
+  },
+  {
+    "id": 115,
+    "question": "Je ne vois plus certaines fonctions, pourquoi ?",
+    "answer": "Votre abonnement est peut-être arrivé à échéance, ou vos droits ne couvrent pas cette fonction. Vérifiez l'écran « Abonnements » ou demandez au propriétaire de l'entreprise.",
+    "category": "Dépannage"
+  },
+  {
+    "id": 116,
+    "question": "Comment mettre à jour l'application ?",
+    "answer": "Ouvrez le store de votre téléphone, recherchez Ateliya et appuyez sur « Mettre à jour ». Sur la version web, la mise à jour est automatique à l'actualisation de la page.",
+    "category": "Dépannage"
+  },
+  {
+    "id": 117,
+    "question": "Le scan du code-barres ne fonctionne pas, que faire ?",
+    "answer": "Autorisez l'accès à l'appareil photo dans les réglages du téléphone, nettoyez l'objectif et scannez dans un endroit bien éclairé en tenant le code bien à plat.",
+    "category": "Dépannage"
+  },
+  {
+    "id": 118,
+    "question": "Le reçu PDF ne s'ouvre pas, que faire ?",
+    "answer": "Vérifiez que vous disposez d'une application de lecture PDF et que la connexion est active. Vous pouvez aussi renvoyer le reçu depuis l'historique des ventes.",
+    "category": "Dépannage"
+  }
+]

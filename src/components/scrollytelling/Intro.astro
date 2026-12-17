@@ -1,0 +1,218 @@
+---
+import { Image } from "astro:assets";
+import dashboard from "../../assets/screens/accueil_atelier.png";
+import AppStoreBadges from "../ui/AppStoreBadges.astro";
+import Icon from "../ui/Icon.astro";
+import StitchDivider from "../ui/StitchDivider.astro";
+---
+
+<section class="intro" aria-labelledby="promise">
+  <div class="intro-inner">
+    <div class="copy">
+      <div class="kicker">
+        <StitchDivider align="left" />
+        Gestion d’atelier de couture
+      </div>
+      <h1 id="promise">
+        Votre atelier,<br />
+        <em>en poche.<svg aria-hidden="true" viewBox="0 0 420 54" fill="none">
+          <path d="M3 41C81 14 215 1 302 13C356 21 356 47 325 45C303 43 318 18 405 22" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        </svg></em>
+      </h1>
+      <p>
+        De la prise de mesures au dernier paiement, suivez chaque commande
+        sur votre téléphone avec Ateliya.
+      </p>
+      <AppStoreBadges class="downloads" />
+    </div>
+
+    <div class="visual">
+      <div class="portrait">
+        <img
+          src="/scrollytelling/atelier.webp"
+          width="1536" height="1024"
+          alt="Une couturière consulte son téléphone dans son atelier."
+          fetchpriority="high"
+        />
+      </div>
+      <div class="device">
+        <Image
+          src={dashboard}
+          alt="Tableau de bord Ateliya avec les commandes en cours et les mesures."
+          width={600}
+          loading="eager"
+          format="webp"
+        />
+      </div>
+    </div>
+
+    <a class="discover" href="#mesures">
+      <span><Icon name="arrow-up-right" class="size-5 rotate-[135deg]" /></span>
+      Une journée avec Ateliya
+    </a>
+  </div>
+</section>
+
+<style>
+  .intro {
+    background: var(--paper);
+    overflow: visible;
+    padding-top: 72px;
+  }
+  .intro-inner {
+    position: relative;
+    width: var(--spread);
+    margin: auto;
+    min-height: max(650px, calc(100svh - 72px));
+    display: grid;
+    align-items: center;
+    padding: 4rem 0 7rem;
+  }
+  .copy {
+    position: relative;
+    z-index: 1;
+    width: max-content;
+  }
+  .kicker, .discover {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    font-weight: 600;
+    gap: 1rem;
+    color: var(--color-primary);
+  }
+  .kicker {
+    font-size: clamp(.65rem, .81vw, .79rem);
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    gap: .8rem;
+  }
+  h1 {
+    margin: 1.7rem 0 clamp(2.3rem, 3.4vw, 3.6rem);
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(3rem, min(7.12vw, 12svh), 7.1rem);
+    letter-spacing: -.065em;
+    line-height: .98;
+  }
+  em {
+    position: relative;
+    font-family: var(--font-serif);
+    font-size: 1.24em;
+    letter-spacing: -.055em;
+    line-height: .86;
+    color: var(--color-primary);
+  }
+  em svg {
+    width: 105%;
+    position: absolute;
+    top: 85%;
+    left: 1%;
+    color: var(--color-gold);
+  }
+  .copy p {
+    max-width: min(35vw, 29rem);
+    color: #42584c;
+    font-size: clamp(1rem, 1.34vw, 1.25rem);
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+  .copy :global(.downloads) { margin-top: 2rem; }
+  .discover {
+    position: absolute;
+    bottom: clamp(2rem, 6svh, 5rem);
+    font-size: .875rem;
+    gap: .8rem;
+  }
+  .discover span {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    width: 2.7rem;
+    aspect-ratio: 1;
+    border: 1px solid #0c5e3f66;
+    transition: transform .25s;
+  }
+  .discover:hover span { transform: translateY(.3rem); }
+  .visual {
+    position: absolute;
+    right: calc((100% - 100vw) / 2);
+    top: 4%;
+    bottom: 0;
+    width: 51vw;
+  }
+  .portrait {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 50% 0 0 0 / 48% 0 0 0;
+  }
+  .portrait::after {
+    content: "";
+    position: absolute;
+    inset: 16px -16px -16px 16px;
+    border: 2px dashed #fff7dda8;
+    border-radius: inherit;
+  }
+  .portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 72% 50%;
+  }
+  .device {
+    position: absolute;
+    left: 12%;
+    top: 61%;
+    width: min(15.6vw, 26svh, 17rem);
+    transform: translate(-50%, -50%) rotate(-8deg);
+    z-index: 4;
+    pointer-events: none;
+    background: #0c100e;
+    padding: 1%;
+    border-radius: 16% / 7.6%;
+    box-shadow: 0 0 0 2px #595f58, 0 0 0 3px #191e1a,
+      -6px 10px 18px #18140c33, 0 32px 52px -10px #241c0f50;
+  }
+  .device img {
+    width: 100%;
+    border-radius: 14% / 6%;
+    display: block;
+  }
+  @media (max-width: 900px) {
+    .intro-inner {
+      padding: 2.25rem 0 0;
+      min-height: auto;
+      justify-items: center;
+      text-align: center;
+    }
+    .copy { width: 100%; }
+    .kicker, .copy p { margin-inline: auto; }
+    .kicker { font-size: .62rem; letter-spacing: .12em; }
+    .kicker :global(.stitch) { width: 2rem; }
+    h1 { font-size: clamp(2.8rem, 13.3vw, 5rem); margin: 1.25rem 0 2rem; }
+    .copy p { max-width: 26rem; font-size: .97rem; line-height: 1.52; }
+    .copy :global(.downloads) { margin-top: 1.3rem; justify-content: center; }
+    .visual {
+      position: relative;
+      top: auto;
+      right: auto;
+      width: min(88vw, 34rem);
+      margin: 2rem -12vw 0 0;
+      height: min(90vw, 31rem);
+    }
+    .portrait { border-radius: 45% 0 0 0; }
+    .portrait::after { inset: 10px -10px -10px 10px; }
+    .device { width: 31%; left: 12%; top: 57%; }
+    .discover { position: static; margin: 1.2rem 0; font-size: .82rem; }
+    .discover span { width: 2.3rem; }
+  }
+  @media (max-width: 380px) {
+    .copy :global(.downloads) { gap: .5rem; }
+    .copy :global(.downloads a) { padding-inline: .65rem; gap: .4rem; }
+  }
+  @media (min-width: 1600px) {
+    .portrait img { object-position: 72% 25%; }
+  }
+</style>

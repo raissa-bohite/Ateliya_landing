@@ -1,0 +1,45 @@
+---
+interface Props { privacy: boolean }
+const { privacy } = Astro.props;
+---
+
+<svg viewBox="0 0 340 250" aria-hidden="true" fill="none" stroke="#0c5e3f" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.3">
+  <circle cx="177" cy="128" r="109" fill={privacy ? "#c7dfcb" : "#f6d79c"} stroke="none" />
+  <circle cx="177" cy="128" r="119" stroke-dasharray="5 6" stroke-width="1.4" opacity=".45" />
+  <path d="M-5 188C74 197 81 115 41 139S96 241 198 183S301 118 348 139" stroke="#d4860c" />
+  <g fill="#e8960a" stroke="none">
+    <path d="M64 34Q66 53 82 55Q66 57 64 76Q62 57 46 55Q62 53 64 34M88 14Q89 25 99 26Q89 27 88 38Q87 27 77 26Q87 25 88 14"/>
+    <path d="M293 154Q295 170 309 172Q295 173 293 190Q291 173 277 172Q291 170 293 154"/>
+  </g>
+  <g transform="rotate(-9 160 125)">
+    <rect x="106" y="37" width="126" height="172" rx="10" fill="#073b2d" />
+    <path d="M110 30H194L226 62V191Q226 201 216 201H110Q100 201 100 191V40Q100 30 110 30Z" fill="#fffdf5" />
+    <path d="M194 30V53Q194 62 203 62H226Z" fill="#ffca68"/>
+    <path d="M120 63H166" stroke-width="6" />
+    <path d="M120 86H204M120 98H204M120 110H185M120 130H201M120 142H182" stroke="#547a67"/>
+    <path d="M119 179C136 156 153 144 137 166S134 178 145 170C158 160 145 180 157 175L170 170" stroke="#ca7900"/>
+  </g>
+  {privacy ? (
+    <g>
+      <path d="M223 102Q244 119 271 122V146Q271 187 223 212Q175 187 175 146V122Q202 119 223 102Z" fill="#0c5e3f"/>
+      <path d="M223 112Q244 126 263 128V145Q263 182 223 203Q183 182 183 145V128Q202 126 223 112Z" stroke="#fcda93" stroke-dasharray="4 5" stroke-width="1.5"/>
+      <path d="M211 151V142A12 12 0 0 1 235 142V151" stroke="#fffdf5" stroke-width="5"/>
+      <rect x="203" y="148" width="40" height="31" rx="6" fill="#ffca68"/>
+      <circle cx="223" cy="161" r="3" fill="#073b2d"/>
+      <path d="M223 162V168" stroke-width="3"/>
+    </g>
+  ) : (
+    <g>
+      <g transform="rotate(35 244 113)">
+        <rect x="233" y="28" width="22" height="114" rx="8" fill="#0c5e3f"/>
+        <path d="M233 110H255V118H233ZM233 135H255L251 145H237Z" fill="#ffca68"/>
+        <path d="M237 145L233 161L244 184L255 161L251 145Z" fill="#ffe3a0"/>
+        <path d="M244 184V161"/><circle cx="244" cy="159" r="2"/>
+        <path d="M244 38V79" stroke="#ffca68" stroke-width="3"/>
+      </g>
+      <circle cx="202" cy="180" r="26" fill="#ffca68" />
+      <circle cx="202" cy="180" r="20" stroke-dasharray="3 4" stroke-width="1.5" />
+      <path d="M192 180L199 187L213 172" stroke-width="4" />
+    </g>
+  )}
+</svg>

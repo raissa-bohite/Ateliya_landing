@@ -84,10 +84,10 @@ export async function verifierAdminParEmail(
 
     const data = await response.json();
 
-    if (!response.ok) {
+    if (!response.ok || data?.success === false) {
       return {
         success: false,
-        message: data?.message ?? "Aucun compte trouvé avec cet email.",
+        message: typeof data?.message === "string" ? data.message : "Aucun compte trouvé avec cet e-mail.",
       };
     }
 
@@ -118,7 +118,7 @@ export async function initierPaiementAbonnement(
 
   const data = await response.json();
 
-  if (!response.ok) {
+  if (!response.ok || data?.success === false) {
     throw new Error(data?.message ?? "Échec de l'initiation du paiement.");
   }
 
@@ -130,8 +130,17 @@ export async function getPaysDisponibles(): Promise<{
   data: PaysOption[];
 }> {
   try {
-    const res = await fetch(`${BASE_URL}/abonnement/pays-disponibles`);
-    return await res.json();
+    const res = await fetch(`${BASE_URL}/abonnement/pays-disponibles`, {
+      signal: AbortSignal.timeout(6000),
+    });
+    if (!res.ok) return { success: false, data: [] };
+    const result = await res.json();
+    if (!result?.success || !Array.isArray(result.data) ||
+        !result.data.every((country: PaysOption) =>
+          Number.isInteger(country?.id) && typeof country.libelle === "string")) {
+      return { success: false, data: [] };
+    }
+    return result;
   } catch {
     return { success: false, data: [] };
   }
@@ -143,8 +152,18 @@ export async function getModulesDisponibles(
   try {
     const res = await fetch(
       `${BASE_URL}/abonnement/modules-disponibles?paysId=${paysId}`,
+      { signal: AbortSignal.timeout(6000) },
     );
-    return await res.json();
+    if (!res.ok) return { success: false, data: [] };
+    const result = await res.json();
+    if (!result?.success || !Array.isArray(result.data) ||
+        !result.data.every((plan: ModuleBackend) =>
+          Number.isInteger(plan?.id) && typeof plan.description === "string" &&
+          typeof plan.duree === "string" && typeof plan.montant === "string" &&
+          Array.isArray(plan.lignes) && plan.lignes.every(line => typeof line?.libelle === "string"))) {
+      return { success: false, data: [] };
+    }
+    return result;
   } catch {
     return { success: false, data: [] };
   }
@@ -153,16 +172,14 @@ export async function getModulesDisponibles(
 export async function verifierStatutPaiement(
   sessionId: string,
 ): Promise<PaymentStatus> {
-  try {
-    const res = await fetch(
-      `${BASE_URL}/abonnement/payment-status/${sessionId}`,
-    );
-    return (await res.json()) as PaymentStatus;
-  } catch {
-    return {
-      sessionId,
-      status: "pending",
-      message: "Vérification en cours...",
-    };
+  const res = await fetch(
+    `${BASE_URL}/abonnement/payment-status/${encodeURIComponent(sessionId)}`,
+    { cache: "no-store", signal: AbortSignal.timeout(10000) },
+  );
+  if (!res.ok) throw new Error("Statut indisponible.");
+  const data: PaymentStatus = await res.json();
+  if (!["pending", "success", "failed", "expired"].includes(data?.status)) {
+    throw new Error("Statut inconnu.");
   }
+  return data;
 }

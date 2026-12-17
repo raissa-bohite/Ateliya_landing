@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/layout/Header.astro";
+import Faq from "../components/sections/Faq.astro";
+import SiteFooter from "../components/layout/SiteFooter.astro";
+---
+
+<BaseLayout
+  title="Questions fréquentes — Ateliya"
+  description="Retrouvez les réponses sur Ateliya, la gestion de votre atelier, les commandes, les mesures, les ventes et votre abonnement."
+>
+  <Header adaptive />
+  <main class="flex-1">
+    <Faq variant="directory" />
+  </main>
+  <SiteFooter />
+</BaseLayout>
+
+<style is:global>
+  :root {
+    --spread: min(calc(100% - 2.5rem), 72rem);
+    --paper: #faf7f0;
+    scroll-padding-top: 72px;
+  }
+  /* Le lien WhatsApp est intégré au bloc de contact sur cette page. */
+  #whatsapp-floating { display: none; }
+  @media (scripting: none) {
+    .faq-directory .faq-tools { display: none; }
+  }
+</style>

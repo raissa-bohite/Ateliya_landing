@@ -14,6 +14,14 @@ export default defineConfig({
   output: "static",
   vite: {
     plugins: [tailwindcss()],
+    // Le build et astro check peuvent précompiler React pendant que le serveur
+    // de développement tourne. Seul le runtime de développement fournit jsxDEV.
+    cacheDir: process.env.NODE_ENV === "production"
+      ? "node_modules/.vite-prod"
+      : "node_modules/.vite-dev",
+    optimizeDeps: {
+      include: ["gsap", "gsap/ScrollTrigger", "lenis", "lucide-react"],
+    },
   },
   integrations: [sitemap(), mdx(), react()],
 });

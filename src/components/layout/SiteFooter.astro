@@ -4,18 +4,11 @@ import Icon from "../ui/Icon.astro";
 
 const YEAR = new Date().getFullYear();
 
-const PAYMENTS = [
-  { name: "Orange Money", src: "/Orange_logo.png" },
-  { name: "MTN Mobile Money", src: "/MTN_Logo.png" },
-  { name: "Moov Money", src: "/moov_logo.png" },
-  { name: "Wave", src: "/wave_logo.webp" },
-];
-
 const PRODUCT = [
   { label: "Fonctionnalités", href: "/fonctionnalites" },
   { label: "Tarifs", href: "/tarifs" },
   { label: "Témoignages", href: "/#temoignages" },
-  { label: "FAQ", href: "/#faq" },
+  { label: "FAQ", href: "/faq" },
 ];
 
 const START = [
@@ -24,36 +17,19 @@ const START = [
 ];
 ---
 
-<footer class="bg-primary-dark text-sm text-white/65">
-  <div class="mx-auto max-w-6xl px-5 py-14 lg:px-8">
-    {/* Moyens de paiement */}
-    <div
-      class="mb-12 flex flex-col items-center gap-5 border-b border-white/15 pb-10 text-center sm:flex-row sm:justify-between sm:text-left"
-    >
-      <p class="text-xs font-bold tracking-[0.2em] text-white/70 uppercase">
-        Paiements intégrés
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
-        {
-          PAYMENTS.map((method) => (
-            <img src={method.src} alt={method.name} class="h-7 w-auto object-contain" loading="lazy" />
-          ))
-        }
-      </div>
-    </div>
-
-    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr]">
-      {/* Marque */}
-      <div class="max-w-sm">
-        <a href="/" class="flex items-center gap-2.5">
-          <img src="/ateliya.webp" alt="Ateliya" width="32" height="32" class="rounded-lg" />
-          <span class="font-serif text-lg font-bold text-white">Ateliya</span>
+<footer id="site-footer" class="bg-primary-dark text-sm text-white/80">
+  <div class="mx-auto max-w-6xl px-5 pt-8 pb-6 sm:px-8 sm:py-12 lg:py-14">
+    <div class="grid grid-cols-2 gap-x-4 gap-y-6 md:grid-cols-[1.5fr_1fr_1fr] md:gap-10">
+      {/* Marque et contact */}
+      <div class="col-span-2 grid grid-cols-[1fr_auto] items-center gap-y-3 md:col-span-1 md:block md:max-w-sm">
+        <a href="/" class="flex w-fit items-center gap-2.5">
+          <img src="/ateliya.webp" alt="" width="32" height="32" class="rounded-lg" />
+          <span class="font-serif text-2xl font-bold tracking-tight text-white">Ateliya</span>
         </a>
-        <p class="mt-4 leading-6">
-          La gestion de votre atelier de couture — clients, mesures, commandes
-          et paiements — réunie dans une seule application.
+        <p class="col-span-2 row-start-2 max-w-sm leading-relaxed text-white/70 md:mt-4">
+          Gérez vos clients, vos mesures et vos commandes depuis votre téléphone.
         </p>
-        <div class="mt-5 flex gap-3">
+        <div class="flex gap-2 md:mt-5 md:gap-3">
           <a
             href={WHATSAPP_URL}
             target="_blank"
@@ -74,9 +50,9 @@ const START = [
       </div>
 
       {/* Produit */}
-      <div>
+      <nav aria-label="Produit">
         <h3 class="font-semibold text-white">Produit</h3>
-        <ul class="mt-4 space-y-3">
+        <ul class="mt-2 md:mt-4 md:space-y-3">
           {
             PRODUCT.map((link) => (
               <li>
@@ -87,12 +63,12 @@ const START = [
             ))
           }
         </ul>
-      </div>
+      </nav>
 
       {/* Commencer */}
-      <div>
+      <nav aria-label="Commencer">
         <h3 class="font-semibold text-white">Commencer</h3>
-        <ul class="mt-4 space-y-3">
+        <ul class="mt-2 md:mt-4 md:space-y-3">
           {
             START.map((link) => (
               <li>
@@ -109,21 +85,28 @@ const START = [
             <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-white">Google Play</a>
           </li>
         </ul>
-      </div>
+      </nav>
     </div>
 
-    <div
-      class="mt-12 flex flex-col gap-3 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between"
-    >
-      <p>© {YEAR} Ateliya. Tous droits réservés.</p>
-      <div class="flex flex-wrap gap-x-5 gap-y-2">
-        <a href="/conditions" class="transition-colors hover:text-white">
-          Conditions d'utilisation
-        </a>
-        <a href="/politique" class="transition-colors hover:text-white">
-          Politique de confidentialité
-        </a>
+    <div class="mt-4 flex flex-col gap-2 border-t border-white/15 pt-4 text-xs text-white/70 md:mt-12 md:flex-row-reverse md:items-center md:justify-between md:pt-6 md:text-sm">
+      <div class="flex flex-wrap gap-x-5">
+        <a href="/conditions" class="py-2 transition-colors hover:text-white">Conditions d’utilisation</a>
+        <a href="/politique" class="py-2 transition-colors hover:text-white">Confidentialité</a>
       </div>
+      <p>© {YEAR} Ateliya. Tous droits réservés.</p>
     </div>
   </div>
 </footer>
+
+<style>
+  @media (width < 48rem) {
+    nav a {
+      display: flex;
+      align-items: center;
+      min-height: 2.625rem;
+    }
+    footer {
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+  }
+</style>

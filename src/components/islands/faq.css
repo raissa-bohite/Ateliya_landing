@@ -1,0 +1,128 @@
+.faq-rows {
+  border-top: 1px solid #bacabe;
+}
+.faq-rows details {
+  border-bottom: 1px solid #bacabe;
+  scroll-margin-top: 10rem;
+}
+.faq-rows summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.25rem;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  padding-block: 1.35rem;
+  font: 550 clamp(1.05rem, 1.42vw, 1.32rem)/1.32 "Bricolage Grotesque Variable", var(--font-sans);
+  letter-spacing: -.022em;
+}
+.faq-rows summary::-webkit-details-marker { display: none; }
+.faq-rows summary svg {
+  box-sizing: content-box;
+  flex: none;
+  color: var(--color-primary);
+  border-radius: 50%;
+  background: #e1ece2;
+  padding: .46rem;
+  transition: transform .25s, background-color .2s;
+}
+.faq-rows summary:hover, .faq-rows details[open] summary { color: var(--color-primary); }
+.faq-rows details[open] svg {
+  color: white;
+  background: var(--color-primary);
+  transform: rotate(45deg);
+}
+.faq-rows p {
+  color: #385548;
+  line-height: 1.7;
+  font-size: 1rem;
+  text-wrap: pretty;
+  white-space: pre-line;
+  margin: -.35rem 3rem 1.5rem 0;
+}
+.faq-tools {
+  position: sticky;
+  top: 72px;
+  z-index: 2;
+  background: var(--paper);
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: .7rem 1rem;
+  padding: 1rem 0 .8rem;
+}
+.faq-tools :is(.faq-search, .faq-select) {
+  display: flex;
+  align-items: center;
+  color: var(--color-primary);
+  background: var(--color-card);
+  border: 1px solid #bccdc2;
+  border-radius: 2rem;
+  position: relative;
+  min-width: 0;
+}
+.faq-tools :is(.faq-search, .faq-select):focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px #0c5e3f20;
+}
+.faq-search { padding: 0 .45rem 0 1.2rem; gap: .8rem; }
+.faq-search svg { flex: none; }
+.faq-tools input, .faq-tools select {
+  width: 100%;
+  min-width: 0;
+  height: 3.35rem;
+  font-size: 1rem;
+  color: var(--color-primary-dark);
+  outline: 0;
+}
+.faq-tools input::-webkit-search-cancel-button { display: none; }
+.faq-tools input::placeholder { color: #52695e; }
+.faq-tools select {
+  padding-inline: 1.3rem 2.7rem;
+  appearance: none;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.faq-select svg { position: absolute; right: 1.1rem; pointer-events: none; }
+.faq-total {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .86rem;
+  min-height: 2rem;
+  color: var(--color-text-secondary);
+}
+.faq-directory button { cursor: pointer; color: var(--color-primary); font-weight: 600; }
+.faq-total button { padding-block: .3rem; text-decoration: underline; text-underline-offset: .22em; }
+.faq-search button { padding: .75rem; }
+.faq-group {
+  display: grid;
+  grid-template-columns: 28% 67%;
+  gap: 5%;
+  margin-bottom: 3.25rem;
+}
+.faq-directory h2 {
+  font: 600 clamp(1.5rem, 2.2vw, 2.1rem)/1.12 "Bricolage Grotesque Variable", var(--font-sans);
+  letter-spacing: -.04em;
+  color: var(--color-primary);
+  text-wrap: balance;
+}
+.faq-group h2 { padding-top: 1.2rem; }
+.faq-directory .faq-rows summary { font-size: 1.12rem; padding-block: 1.05rem; }
+.faq-empty { padding-block: 3rem; text-align: center; }
+.faq-empty p { color: var(--color-text-secondary); margin: 1rem auto; }
+.faq-empty button { display: inline-flex; gap: .8rem; align-items: center; padding: .8rem; }
+
+@media (max-width: 900px) {
+  .faq-rows summary, .faq-directory .faq-rows summary { padding-block: 1.05rem; gap: .8rem; font-size: 1.05rem; }
+  .faq-rows p { margin-right: .3rem; font-size: .95rem; }
+  .faq-rows summary svg { padding: .37rem; }
+  .faq-group { display: block; margin-bottom: 1.65rem; }
+  .faq-group h2 { margin-bottom: 1.25rem; padding-top: .75rem; }
+  .faq-tools { grid-template-columns: minmax(0, 1fr); gap: .55rem; padding-block: .7rem; }
+  .faq-tools input, .faq-tools select { height: 2.95rem; }
+  .faq-rows details { scroll-margin-top: 12rem; }
+}
+@media (max-height: 580px) {
+  .faq-tools { position: static; }
+}

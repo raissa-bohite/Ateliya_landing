@@ -1,0 +1,131 @@
+---
+import { Image } from "astro:assets";
+import team from "../../assets/cta.webp";
+import AppStoreBadges from "../ui/AppStoreBadges.astro";
+import Icon from "../ui/Icon.astro";
+import StitchDivider from "../ui/StitchDivider.astro";
+import { TESTIMONIALS } from "../../data/testimonials";
+---
+
+<section id="temoignages">
+  <div class="testimonials">
+    <StitchDivider />
+    <h2>La parole <em>aux ateliers.</em></h2>
+    <div class="voices">
+      {TESTIMONIALS.map(({quote, author, role}) => (
+        <figure data-reveal>
+          <Icon name="quote" class="size-7 text-gold" />
+          <blockquote>{quote}</blockquote>
+          <figcaption><strong>{author}</strong>{role}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="invitation">
+    <div class="picture">
+      <Image src={team} alt="Des créateurs et créatrices en tenues coordonnées" widths={[640, 960, 1440]} sizes="(max-width: 900px) 100vw, 50vw" />
+    </div>
+    <div class="cta" data-reveal>
+      <h2>Et demain, <em>dans votre atelier ?</em></h2>
+      <p>Enregistrez votre première commande gratuitement, sans carte bancaire.</p>
+      <a class="signup" href="/inscription">Créer mon atelier <Icon name="arrow-up-right" class="size-5" /></a>
+      <AppStoreBadges />
+    </div>
+  </div>
+</section>
+
+<style>
+  #temoignages, .closing { background: var(--paper); }
+  .testimonials, .invitation { width: var(--spread); margin: auto; }
+  .testimonials { text-align: center; padding-block: clamp(4rem, 8vw, 9rem); }
+  h2 {
+    font: 600 clamp(2.35rem, 4.25vw, 4.6rem)/1 var(--display);
+    margin-top: 1.5rem;
+    letter-spacing: -.05em;
+    text-wrap: balance;
+  }
+  em {
+    font: italic 600 1.17em/1 var(--font-serif);
+    color: var(--color-primary);
+  }
+  .voices {
+    text-align: left;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: clamp(2rem, 4vw, 4rem);
+  }
+  figure {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 clamp(1rem, 3vw, 3.5rem);
+  }
+  figure + figure { border-left: 1px dashed #49645866; }
+  blockquote {
+    margin: 1.2rem 0 2rem;
+    font: 500 clamp(1.15rem, 1.53vw, 1.5rem)/1.38 var(--display);
+    letter-spacing: -.02em;
+  }
+  figcaption { margin-top: auto; font-size: .83rem; color: var(--color-text-secondary); }
+  strong { display: block; color: var(--color-primary); font-size: 1rem; }
+  .closing { background: #073b2d; }
+  .invitation {
+    display: grid;
+    grid-template-columns: 53% 41%;
+    gap: 6%;
+    color: var(--paper);
+    align-items: center;
+    padding-block: clamp(3rem,6vw,7rem);
+  }
+  .picture {
+    position: relative;
+    border-radius: 2rem 2rem 8rem 2rem;
+    overflow: hidden;
+  }
+  .picture::before {
+    content: "";
+    position: absolute;
+    inset: .8rem;
+    border: 2px dashed #ffffff8c;
+    border-radius: inherit;
+  }
+  img { width: 100%; height: auto; }
+  .cta h2 { margin-top: 0; }
+  .cta em { color: var(--color-honey); display: block; }
+  p { max-width: 25rem; line-height: 1.6; margin: 1.5rem 0; }
+  .signup {
+    display: inline-flex;
+    align-items: center;
+    gap: 2rem;
+    border-radius: 4rem;
+    background: var(--color-honey);
+    color: #071f14;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .signup:hover { background: white; }
+  .cta :global(div a) {
+    background: transparent;
+    color: white;
+    border: 1px solid #ffffff59;
+    padding: .5rem 1rem;
+    min-height: 48px;
+  }
+  .cta :global(div a:hover) { background: #ffffff14; }
+  @media (max-width: 900px) {
+    .voices, .invitation { display: flex; flex-direction: column; gap: 1.8rem; }
+    .voices { max-width: 32rem; margin-inline: auto; }
+    figure { padding-inline: 0; }
+    figure + figure { border: 0; border-top: 1px dashed #49645866; padding-top: 1.8rem; }
+    blockquote { margin: .7rem 0 1rem; }
+    .picture { width: 100%; max-width: 33rem; border-radius: 1rem 1rem 4rem 1rem; }
+    .cta { text-align: center; }
+    .cta :global(div) { justify-content: center; }
+    .cta :global(div a) { padding-inline: .65rem; }
+  }
+</style>

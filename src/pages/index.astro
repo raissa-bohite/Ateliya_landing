@@ -1,12 +1,11 @@
 ---
+import "@fontsource-variable/bricolage-grotesque";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Header from "../components/layout/Header.astro";
-import Hero from "../components/sections/Hero.astro";
-import Features from "../components/sections/Features.astro";
-import Showcase from "../components/sections/Showcase.astro";
-import Testimonials from "../components/sections/Testimonials.astro";
+import Intro from "../components/scrollytelling/Intro.astro";
+import Story from "../components/scrollytelling/Story.astro";
+import Closing from "../components/scrollytelling/Closing.astro";
 import Faq from "../components/sections/Faq.astro";
-import Cta from "../components/sections/Cta.astro";
 import SiteFooter from "../components/layout/SiteFooter.astro";
 ---
 
@@ -14,14 +13,27 @@ import SiteFooter from "../components/layout/SiteFooter.astro";
   title="Ateliya — Gestion d'atelier de couture intelligente"
   description="Ateliya centralise la gestion de votre atelier de couture : clients, mesures, commandes et paiements, sur mobile. Essai gratuit, sans carte bancaire."
 >
-  <Header transparentUntilScroll />
-  <main class="flex-1">
-    <Hero />
-    <Features />
-    <Showcase />
-    <Testimonials />
+  <Header adaptive />
+  <main class="flex-1 overflow-clip">
+    <Intro />
+    <Story />
+    <Closing />
     <Faq />
-    <Cta />
   </main>
   <SiteFooter />
 </BaseLayout>
+
+<style is:global>
+  :root {
+    --spread: min(86vw, 86rem);
+    --paper: #faf7f0;
+    --display: "Bricolage Grotesque Variable", var(--font-sans);
+    scroll-padding-top: 72px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :root { scroll-behavior: smooth; }
+  }
+  @media (max-width: 900px) {
+    :root { --spread: calc(100% - 2.5rem); }
+  }
+</style>
